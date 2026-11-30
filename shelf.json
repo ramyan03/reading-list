@@ -48,6 +48,11 @@
     "comic-absolute-batman": {
       "finished": "2025-10"
     },
+    "comic-avengers-vol-5-hickman": {
+      "at": "Start: Avengers #1-3, then New Avengers #1-3 (alternate per chart)",
+      "started": "2026-11",
+      "status": "active"
+    },
     "comic-batgirl-year-one": {
       "finished": "2025-10"
     },
@@ -100,8 +105,14 @@
     },
     "comic-fantastic-four-ff-hickman": {
       "at": "Done through #604 and FF #16. Next: v6 + FF v4, alternating",
-      "progress": 45,
+      "finished": "2026-11",
+      "progress": 60,
+      "status": "done",
       "total": 60
+    },
+    "comic-new-avengers-vol-3-hickman": {
+      "started": "2026-11",
+      "status": "active"
     },
     "comic-nightwing-year-one": {
       "finished": "2025-10"

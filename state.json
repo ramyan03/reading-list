@@ -66,16 +66,29 @@
       "title": "Grand Theft Auto VI"
     },
     {
-      "at": "Done through #604 and FF #16. Next: v6 + FF v4, alternating",
+      "at": "Start: Avengers #1-3, then New Avengers #1-3 (alternate per chart)",
       "cat": "comic",
-      "hrs": 13,
-      "id": "comic-fantastic-four-ff-hickman",
-      "note": "Fantastic Four #570–611 and FF #1–23. Modern Doom's origin: Council of Reeds, Valeria, the Future Foundation.",
-      "progress": 45,
+      "hrs": 9,
+      "id": "comic-avengers-vol-5-hickman",
+      "note": "Avengers #1–44. Interleave with New Avengers from about #18.",
+      "progress": 0,
+      "started": "2026-11",
       "status": "active",
       "tier": "must",
-      "title": "Fantastic Four / FF (Hickman)",
-      "total": 60
+      "title": "Avengers Vol. 5 (Hickman)",
+      "total": 44
+    },
+    {
+      "cat": "comic",
+      "hrs": 6,
+      "id": "comic-new-avengers-vol-3-hickman",
+      "note": "New Avengers #1–33. Illuminati and incursions, the backbone of what Doomsday adapts.",
+      "progress": 0,
+      "started": "2026-11",
+      "status": "active",
+      "tier": "must",
+      "title": "New Avengers Vol. 3 (Hickman)",
+      "total": 33
     }
   ],
   "deadline": {
@@ -98,15 +111,15 @@
         "hrs": 9,
         "id": "comic-avengers-vol-5-hickman",
         "progress": 0,
-        "status": "next",
+        "status": "active",
         "title": "Avengers Vol. 5 (Hickman)",
         "total": 44
       },
       {
         "hrs": 13,
         "id": "comic-fantastic-four-ff-hickman",
-        "progress": 45,
-        "status": "active",
+        "progress": 60,
+        "status": "done",
         "title": "Fantastic Four / FF (Hickman)",
         "total": 60
       },
@@ -122,7 +135,7 @@
         "hrs": 6,
         "id": "comic-new-avengers-vol-3-hickman",
         "progress": 0,
-        "status": "next",
+        "status": "active",
         "title": "New Avengers Vol. 3 (Hickman)",
         "total": 33
       },
@@ -251,17 +264,17 @@
           "items": [
             {
               "id": "comic-fantastic-four-ff-hickman",
-              "status": "active",
+              "status": "done",
               "title": "Fantastic Four / FF (Hickman)"
             },
             {
               "id": "comic-avengers-vol-5-hickman",
-              "status": "next",
+              "status": "active",
               "title": "Avengers Vol. 5 (Hickman)"
             },
             {
               "id": "comic-new-avengers-vol-3-hickman",
-              "status": "next",
+              "status": "active",
               "title": "New Avengers Vol. 3 (Hickman)"
             },
             {
@@ -540,6 +553,19 @@
       "status": "done",
       "title": "Clayface (Detective Comics)",
       "total": 6
+    },
+    {
+      "at": "Done through #604 and FF #16. Next: v6 + FF v4, alternating",
+      "cat": "comic",
+      "finished": "2026-11",
+      "hrs": 13,
+      "id": "comic-fantastic-four-ff-hickman",
+      "note": "Fantastic Four #570–611 and FF #1–23. Modern Doom's origin: Council of Reeds, Valeria, the Future Foundation.",
+      "progress": 60,
+      "status": "done",
+      "tier": "must",
+      "title": "Fantastic Four / FF (Hickman)",
+      "total": 60
     }
   ],
   "synced": true,
@@ -618,28 +644,6 @@
     "comic": [
       {
         "cat": "comic",
-        "hrs": 9,
-        "id": "comic-avengers-vol-5-hickman",
-        "note": "Avengers #1–44. Interleave with New Avengers from about #18.",
-        "progress": 0,
-        "status": "next",
-        "tier": "must",
-        "title": "Avengers Vol. 5 (Hickman)",
-        "total": 44
-      },
-      {
-        "cat": "comic",
-        "hrs": 6,
-        "id": "comic-new-avengers-vol-3-hickman",
-        "note": "New Avengers #1–33. Illuminati and incursions, the backbone of what Doomsday adapts.",
-        "progress": 0,
-        "status": "next",
-        "tier": "must",
-        "title": "New Avengers Vol. 3 (Hickman)",
-        "total": 33
-      },
-      {
-        "cat": "comic",
         "hrs": 1.5,
         "id": "comic-infinity",
         "note": "Infinity #1–6. Slots in around New Avengers #7–12.",
@@ -648,6 +652,17 @@
         "tier": "must",
         "title": "Infinity",
         "total": 6
+      },
+      {
+        "cat": "comic",
+        "hrs": 3.5,
+        "id": "comic-secret-wars-2015",
+        "note": "Secret Wars #1–9. The finale, Doom as god-king. What Doomsday directly adapts.",
+        "progress": 0,
+        "status": "next",
+        "tier": "must",
+        "title": "Secret Wars (2015)",
+        "total": 9
       }
     ],
     "game": [
