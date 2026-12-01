@@ -93,7 +93,7 @@
   ],
   "deadline": {
     "date": "2026-12-18",
-    "daysLeft": 18,
+    "daysLeft": 17,
     "items": [
       {
         "hrs": 5,
@@ -154,168 +154,6 @@
     "title": "Avengers: Doomsday"
   },
   "plan": [
-    {
-      "lines": [
-        {
-          "cat": "book",
-          "go": 4,
-          "items": [
-            {
-              "id": "dune-messiah-frank-herbert",
-              "status": "active",
-              "title": "Dune Messiah"
-            }
-          ],
-          "note": "Nov 12 to 14, ready for Dune 3",
-          "text": "Dune Messiah, reread",
-          "words": "83k"
-        },
-        {
-          "cat": "book",
-          "flag": "Before Dec 18 🪐",
-          "go": 11,
-          "items": [
-            {
-              "id": "children-of-dune-frank-herbert",
-              "status": "next",
-              "title": "Children of Dune"
-            }
-          ],
-          "note": "Nov 15 to 25",
-          "text": "Children of Dune, from page 1",
-          "words": "220k"
-        },
-        {
-          "cat": "book",
-          "go": 1,
-          "items": [
-            {
-              "id": "the-communist-manifesto-karl-marx",
-              "status": "next",
-              "title": "The Communist Manifesto"
-            }
-          ],
-          "note": "Filler, any single commute",
-          "text": "The Communist Manifesto",
-          "words": "18k"
-        },
-        {
-          "cat": "book",
-          "go": 4,
-          "items": [
-            {
-              "id": "frankenstein-mary-shelley",
-              "status": "next",
-              "title": "Frankenstein"
-            }
-          ],
-          "note": "Nov 26 to 29",
-          "text": "Frankenstein",
-          "words": "75k"
-        },
-        {
-          "cat": "anime",
-          "items": [
-            {
-              "id": "anime-hunter-x-hunter-2011",
-              "status": "active",
-              "title": "Hunter x Hunter (2011)"
-            }
-          ],
-          "note": "Eps 76 to 148, ~29h. FMAB done",
-          "text": "Hunter x Hunter: the Chimera Ant arc"
-        },
-        {
-          "cat": "show",
-          "items": [
-            {
-              "id": "show-bojack-horseman",
-              "status": "active",
-              "title": "Bojack Horseman"
-            },
-            {
-              "id": "show-band-of-brothers",
-              "status": "next",
-              "title": "Band of Brothers"
-            }
-          ],
-          "text": "Finish Bojack by mid-November, Band of Brothers on alternate evenings"
-        },
-        {
-          "cat": "show",
-          "items": [],
-          "note": "6 eps, ~4h",
-          "text": "Slow Horses S1 after Bojack"
-        },
-        {
-          "cat": "game",
-          "items": [
-            {
-              "id": "game-shadow-of-the-colossus",
-              "status": "next",
-              "title": "Shadow of the Colossus"
-            }
-          ],
-          "note": "~8h, one weekend",
-          "text": "Shadow of the Colossus"
-        },
-        {
-          "cat": "comic",
-          "items": [
-            {
-              "id": "comic-fantastic-four-ff-hickman",
-              "status": "done",
-              "title": "Fantastic Four / FF (Hickman)"
-            },
-            {
-              "id": "comic-avengers-vol-5-hickman",
-              "status": "active",
-              "title": "Avengers Vol. 5 (Hickman)"
-            },
-            {
-              "id": "comic-new-avengers-vol-3-hickman",
-              "status": "active",
-              "title": "New Avengers Vol. 3 (Hickman)"
-            },
-            {
-              "id": "comic-infinity",
-              "status": "next",
-              "title": "Infinity"
-            },
-            {
-              "id": "comic-secret-wars-2015",
-              "status": "next",
-              "title": "Secret Wars (2015)"
-            }
-          ],
-          "note": "~5h a weekend to make Dec 18",
-          "text": "Hickman: finish FF, then Avengers and New Avengers"
-        },
-        {
-          "cat": "manga",
-          "items": [
-            {
-              "id": "manga-one-piece",
-              "status": "paused",
-              "title": "One Piece"
-            },
-            {
-              "id": "manga-monster",
-              "status": "next",
-              "title": "Monster"
-            },
-            {
-              "id": "manga-dandadan",
-              "status": "next",
-              "title": "Dandadan"
-            }
-          ],
-          "note": "Evenings",
-          "text": "Back to One Piece at ch. 215, start Monster or Dandadan"
-        }
-      ],
-      "month": "November 2026"
-    },
     {
       "lines": [
         {
@@ -569,7 +407,7 @@
     }
   ],
   "synced": true,
-  "today": "2026-11-30",
+  "today": "2026-12-01",
   "units": {
     "anime": "eps",
     "book": "pages",
