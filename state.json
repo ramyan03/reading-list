@@ -263,17 +263,6 @@
       "title": "Norwegian Wood"
     },
     {
-      "author": "Oscar Wilde",
-      "cat": "book",
-      "finished": "2026-09",
-      "id": "the-picture-of-dorian-gray-oscar-wilde",
-      "mine": "8.5/10, full review written",
-      "myScore": 8.5,
-      "note": "A man's soul corrupts while his portrait ages: Wilde's only novel, packed with aphorisms about beauty and sin.",
-      "status": "done",
-      "title": "The Picture of Dorian Gray"
-    },
-    {
       "author": "Jane Austen",
       "cat": "book",
       "finished": "2026-10",
@@ -285,16 +274,6 @@
       "title": "Pride and Prejudice"
     },
     {
-      "author": "Aldous Huxley",
-      "cat": "book",
-      "finished": "2026-09",
-      "id": "brave-new-world-aldous-huxley",
-      "myScore": 6,
-      "note": "Pleasure as control: Huxley's dystopia is more relevant than Orwell's because it already happened.",
-      "status": "done",
-      "title": "Brave New World"
-    },
-    {
       "author": "Albert Camus",
       "cat": "book",
       "finished": "2026-10",
@@ -304,16 +283,6 @@
       "note": "A man kills someone and feels nothing: the defining existentialist novel, read in an afternoon.",
       "status": "done",
       "title": "The Stranger"
-    },
-    {
-      "author": "F. Scott Fitzgerald",
-      "cat": "book",
-      "finished": "2026-09",
-      "id": "the-great-gatsby-f-scott-fitzgerald",
-      "myScore": 7,
-      "note": "The American Dream exposed as hollow: the most taught novel in American schools for a reason.",
-      "status": "done",
-      "title": "The Great Gatsby"
     },
     {
       "author": "John Steinbeck",
