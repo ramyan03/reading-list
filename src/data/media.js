@@ -531,11 +531,12 @@ export const media = [
   { id:"comic-batman-hush", cat:"comic", title:"Batman: Hush", status:"done" },
   { id:"comic-batman-under-the-red-hood", cat:"comic", title:"Batman: Under the Red Hood", status:"done" },
   { id:"comic-absolute-batman", cat:"comic", title:"Absolute Batman", status:"done" },
+  { id:"comic-invincible-compendium-1", cat:"comic", title:"Invincible Compendium 1", status:"done", note:"Invincible #1–47." },
   { id:"comic-batman-sword-of-azrael", cat:"comic", title:"Batman: Sword of Azrael", status:"done" },
   { id:"comic-clayface-detective-comics", cat:"comic", title:"Clayface (Detective Comics)", status:"active", progress:0, total:6, note:"Detective Comics #40, #298 and #604 to #607." },
   { id:"comic-avengers-vol-5-hickman", cat:"comic", title:"Avengers Vol. 5 (Hickman)", status:"next", tier:"must", hrs:9, progress:0, total:44, order:2, project:"doomsday", note:"Avengers #1–44. Interleave with New Avengers from about #18." },
   { id:"comic-fantastic-four-ff-hickman", cat:"comic", title:"Fantastic Four / FF (Hickman)", status:"active", tier:"must", hrs:13, progress:0, total:65, order:1, project:"doomsday", note:"Fantastic Four #570–611 and FF #1–23. Modern Doom's origin: Council of Reeds, Valeria, the Future Foundation." },
   { id:"comic-infinity", cat:"comic", title:"Infinity", status:"next", tier:"must", hrs:1.5, progress:0, total:6, order:4, project:"doomsday", note:"Infinity #1–6. Slots in around New Avengers #7–12." },
   { id:"comic-new-avengers-vol-3-hickman", cat:"comic", title:"New Avengers Vol. 3 (Hickman)", status:"next", tier:"must", hrs:6, progress:0, total:33, order:3, project:"doomsday", note:"New Avengers #1–33. Illuminati and incursions, the backbone of what Doomsday adapts." },
-  { id:"comic-secret-wars-2015", cat:"comic", title:"Secret Wars (2015)", status:"next", tier:"must", hrs:3.5, progress:0, total:9, order:5, project:"doomsday", note:"Secret Wars #1–9. The finale, Doom as god-king. What Doomsday directly adapts." },
+  { id:"comic-secret-wars-2015", cat:"comic", title:"Secret Wars (2015)", status:"next", tier:"must", hrs:3.5, progress:0, total:9, order:5, project:"doomsday", note:"Secret Wars #1–9 (plus Free Comic Book Day 2015 #0). The finale. What Doomsday directly adapts." },
 ];
