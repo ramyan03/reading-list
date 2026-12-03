@@ -93,7 +93,7 @@
   ],
   "deadline": {
     "date": "2026-12-18",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "items": [
       {
         "hrs": 5,
@@ -106,6 +106,18 @@
         "id": "show-loki-season-2",
         "status": "next",
         "title": "Loki Season 2"
+      },
+      {
+        "hrs": 2,
+        "id": "show-captain-america-brave-new-world",
+        "status": "next",
+        "title": "Captain America: Brave New World (film)"
+      },
+      {
+        "hrs": 2,
+        "id": "show-the-marvels",
+        "status": "next",
+        "title": "The Marvels (film)"
       },
       {
         "hrs": 9,
@@ -296,6 +308,17 @@
       "title": "Of Mice and Men"
     },
     {
+      "at": "40% in",
+      "author": "Frank Herbert",
+      "cat": "book",
+      "finished": "2026-12",
+      "id": "children-of-dune-frank-herbert",
+      "mine": "Owned, paused. Close it off.",
+      "note": "The children of a god-emperor and what happens to a society built on prophecy.",
+      "status": "done",
+      "title": "Children of Dune"
+    },
+    {
       "at": "Book 1",
       "author": "Pierce Brown",
       "cat": "book",
@@ -376,7 +399,7 @@
     }
   ],
   "synced": true,
-  "today": "2026-12-02",
+  "today": "2026-12-03",
   "units": {
     "anime": "eps",
     "book": "pages",
@@ -420,16 +443,6 @@
     ],
     "book": [
       {
-        "at": "Starting again from page 1 after Messiah, Nov 15",
-        "author": "Frank Herbert",
-        "cat": "book",
-        "id": "children-of-dune-frank-herbert",
-        "mine": "Owned, paused. Close it off.",
-        "note": "The children of a god-emperor and what happens to a society built on prophecy.",
-        "status": "next",
-        "title": "Children of Dune"
-      },
-      {
         "author": "Mary Shelley",
         "cat": "book",
         "id": "frankenstein-mary-shelley",
@@ -446,6 +459,15 @@
         "note": "Racial injustice seen through a child's eyes: the most morally instructive American novel.",
         "status": "next",
         "title": "To Kill a Mockingbird"
+      },
+      {
+        "at": "Filler for any single commute",
+        "author": "Karl Marx",
+        "cat": "book",
+        "id": "the-communist-manifesto-karl-marx",
+        "mine": "On Goodreads list, very short",
+        "status": "next",
+        "title": "The Communist Manifesto"
       }
     ],
     "comic": [
