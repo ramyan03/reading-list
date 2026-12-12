@@ -93,7 +93,7 @@
   ],
   "deadline": {
     "date": "2026-12-18",
-    "daysLeft": 7,
+    "daysLeft": 6,
     "items": [
       {
         "hrs": 5,
@@ -399,7 +399,7 @@
     }
   ],
   "synced": true,
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "units": {
     "anime": "eps",
     "book": "pages",
