@@ -63,17 +63,6 @@
     },
     {
       "cat": "comic",
-      "hrs": 3,
-      "id": "comic-infamous-iron-man",
-      "note": "Infamous Iron Man #1–12 + Invincible Iron Man #600. Doom trying to be a hero after Secret Wars. Invincible #593–599 optional.",
-      "progress": 0,
-      "status": "active",
-      "tier": "good",
-      "title": "Infamous Iron Man (Bendis)",
-      "total": 13
-    },
-    {
-      "cat": "comic",
       "hrs": 0.75,
       "id": "comic-triumph-and-torment",
       "note": "Stern & Mignola graphic novel (1989).",
@@ -213,8 +202,8 @@
       {
         "hrs": 3,
         "id": "comic-infamous-iron-man",
-        "progress": 0,
-        "status": "active",
+        "progress": 13,
+        "status": "done",
         "title": "Infamous Iron Man (Bendis)",
         "total": 13
       },
@@ -616,6 +605,18 @@
       "tier": "must",
       "title": "Secret Wars (2015)",
       "total": 9
+    },
+    {
+      "cat": "comic",
+      "finished": "2026-12",
+      "hrs": 3,
+      "id": "comic-infamous-iron-man",
+      "note": "Infamous Iron Man #1–12 + Invincible Iron Man #600. Doom trying to be a hero after Secret Wars. Invincible #593–599 optional.",
+      "progress": 13,
+      "status": "done",
+      "tier": "good",
+      "title": "Infamous Iron Man (Bendis)",
+      "total": 13
     }
   ],
   "synced": true,
