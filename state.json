@@ -156,7 +156,7 @@
       {
         "hrs": 2.5,
         "id": "show-avengers-doomsday",
-        "status": "next",
+        "status": "done",
         "title": "Avengers: Doomsday (film)"
       },
       {
@@ -518,6 +518,16 @@
       "note": "Doomsday prep rewatch.",
       "status": "done",
       "title": "The Avengers (film, 2012)"
+    },
+    {
+      "cat": "show",
+      "finished": "2026-12",
+      "hrs": 2.5,
+      "id": "show-avengers-doomsday",
+      "note": "In theatres Sat Dec 19.",
+      "status": "done",
+      "tier": "must",
+      "title": "Avengers: Doomsday (film)"
     },
     {
       "at": "About halfway, finish by end of October",

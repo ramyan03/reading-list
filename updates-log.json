@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-18T00:10:57.374Z",
-  "commit": "09a6a33",
+  "at": "2026-12-20T17:44:28.392Z",
+  "commit": "f20a551",
   "vercelEnv": "production",
   "branch": "main",
   "hasUpstash": true,
@@ -12,7 +12,8 @@
     "2026-12-03.csv: already applied",
     "2026-12-17.csv: already applied",
     "2026-12-17b.csv: already applied",
-    "2026-12-17c.csv line 2: show-the-avengers-2012 myScore=9.5",
-    "2026-12-17c.csv: saved 1 item(s)"
+    "2026-12-17c.csv: already applied",
+    "2026-12-20.csv line 2: show-avengers-doomsday status=done",
+    "2026-12-20.csv: saved 1 item(s)"
   ]
 }
