@@ -61,6 +61,7 @@ export const media = [
   { id:"show-avengers-endgame", cat:"show", title:"Avengers: Endgame (film)", status:"next", tier:"must", hrs:3, order:2, project:"doomsday", note:"Rewatch Fri Dec 18." },
   { id:"show-spider-man-2002", cat:"show", title:"Spider-Man (film, 2002)", status:"next", tier:"good", hrs:2, order:3, project:"doomsday", note:"Sat morning before Doomsday, if time." },
   { id:"show-avengers-doomsday", cat:"show", title:"Avengers: Doomsday (film)", status:"next", tier:"must", hrs:2.5, order:4, project:"doomsday", note:"In theatres Sat Dec 19." },
+  { id:"show-dune-part-three", cat:"show", title:"Dune: Part Three (film)", status:"done", hrs:2.75, finished:"2026-12", myScore:7, note:"Watched Dec 21. Provisional 7/10; review to come." },
   { id:"show-mr-robot", cat:"show", title:"Mr Robot", status:"backlog", tier:"must", hrs:22, note:"2027. One of the best finales in TV." },
   { id:"show-my-adventures-with-superman", cat:"show", title:"My Adventures with Superman", status:"done", myScore:9 },
   { id:"show-narcos-s1-3", cat:"show", title:"Narcos (S1-3)", status:"done", myScore:9, mine:"First few seasons" },
