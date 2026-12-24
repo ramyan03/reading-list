@@ -1,6 +1,17 @@
 {
   "active": [
     {
+      "at": "Page 45",
+      "author": "John Steinbeck",
+      "cat": "book",
+      "id": "east-of-eden-john-steinbeck",
+      "mine": "Gift, slot after Of Mice and Men (Steinbeck run)",
+      "note": "Good and evil across two families in California: Steinbeck's most ambitious novel and his personal favourite.",
+      "started": "2026-12",
+      "status": "active",
+      "title": "East of Eden"
+    },
+    {
       "at": "About 4 entries in",
       "author": "Marcus Aurelius",
       "cat": "book",
@@ -18,16 +29,6 @@
       "status": "active",
       "tier": "must",
       "title": "Bojack Horseman"
-    },
-    {
-      "cat": "show",
-      "hrs": 2,
-      "id": "show-captain-america-brave-new-world",
-      "note": "Sam as Captain America.",
-      "started": "2026-12",
-      "status": "active",
-      "tier": "must",
-      "title": "Captain America: Brave New World (film)"
     },
     {
       "at": "Restarting at ep 76 (Chimera Ant)",
@@ -60,15 +61,6 @@
       "status": "active",
       "tier": "must",
       "title": "Grand Theft Auto VI"
-    },
-    {
-      "cat": "comic",
-      "hrs": 0.75,
-      "id": "comic-triumph-and-torment",
-      "note": "Stern & Mignola graphic novel (1989).",
-      "status": "active",
-      "tier": "good",
-      "title": "Doctor Strange & Doctor Doom: Triumph and Torment"
     }
   ],
   "deadline": {
@@ -90,7 +82,7 @@
       {
         "hrs": 2,
         "id": "show-captain-america-brave-new-world",
-        "status": "active",
+        "status": "done",
         "title": "Captain America: Brave New World (film)"
       },
       {
@@ -138,13 +130,13 @@
       {
         "hrs": 2.5,
         "id": "show-avengers-infinity-war",
-        "status": "next",
+        "status": "done",
         "title": "Avengers: Infinity War (film)"
       },
       {
         "hrs": 3,
         "id": "show-avengers-endgame",
-        "status": "next",
+        "status": "done",
         "title": "Avengers: Endgame (film)"
       },
       {
@@ -210,15 +202,15 @@
       {
         "hrs": 1.5,
         "id": "comic-books-of-doom",
-        "progress": 0,
-        "status": "next",
+        "progress": 6,
+        "status": "done",
         "title": "Fantastic Four: Books of Doom",
         "total": 6
       },
       {
         "hrs": 0.75,
         "id": "comic-triumph-and-torment",
-        "status": "active",
+        "status": "done",
         "title": "Doctor Strange & Doctor Doom: Triumph and Torment"
       },
       {
@@ -370,6 +362,16 @@
       "title": "Pride and Prejudice"
     },
     {
+      "author": "Mary Shelley",
+      "cat": "book",
+      "finished": "2026-12",
+      "id": "frankenstein-mary-shelley",
+      "mine": "Owned",
+      "note": "The original sci-fi novel: about creation, responsibility, and what makes something human.",
+      "status": "done",
+      "title": "Frankenstein"
+    },
+    {
       "author": "Albert Camus",
       "cat": "book",
       "finished": "2026-10",
@@ -395,7 +397,7 @@
       "at": "40% in",
       "author": "Frank Herbert",
       "cat": "book",
-      "finished": "2026-12",
+      "finished": "2026-11",
       "id": "children-of-dune-frank-herbert",
       "mine": "Owned, paused. Close it off.",
       "note": "The children of a god-emperor and what happens to a society built on prophecy.",
@@ -468,6 +470,17 @@
       "cat": "show",
       "finished": "2026-12",
       "hrs": 2,
+      "id": "show-captain-america-brave-new-world",
+      "note": "Sam as Captain America.",
+      "started": "2026-12",
+      "status": "done",
+      "tier": "must",
+      "title": "Captain America: Brave New World (film)"
+    },
+    {
+      "cat": "show",
+      "finished": "2026-12",
+      "hrs": 2,
       "id": "show-x-men-2000",
       "note": "Doomsday prep rewatch.",
       "status": "done",
@@ -523,6 +536,26 @@
       "cat": "show",
       "finished": "2026-12",
       "hrs": 2.5,
+      "id": "show-avengers-infinity-war",
+      "note": "Rewatch Thu Dec 17.",
+      "status": "done",
+      "tier": "must",
+      "title": "Avengers: Infinity War (film)"
+    },
+    {
+      "cat": "show",
+      "finished": "2026-12",
+      "hrs": 3,
+      "id": "show-avengers-endgame",
+      "note": "Rewatch Fri Dec 18.",
+      "status": "done",
+      "tier": "must",
+      "title": "Avengers: Endgame (film)"
+    },
+    {
+      "cat": "show",
+      "finished": "2026-12",
+      "hrs": 2.5,
       "id": "show-avengers-doomsday",
       "myScore": 2,
       "note": "In theatres Sat Dec 19.",
@@ -572,7 +605,7 @@
       "id": "comic-avengers-vol-5-hickman",
       "note": "Avengers #1–44. Interleave with New Avengers from about #18.",
       "progress": 44,
-      "started": "2026-11",
+      "started": "2026-12",
       "status": "done",
       "tier": "must",
       "title": "Avengers Vol. 5 (Hickman)",
@@ -610,7 +643,7 @@
       "id": "comic-new-avengers-vol-3-hickman",
       "note": "New Avengers #1–33. Illuminati and incursions, the backbone of what Doomsday adapts.",
       "progress": 33,
-      "started": "2026-11",
+      "started": "2026-12",
       "status": "done",
       "tier": "must",
       "title": "New Avengers Vol. 3 (Hickman)",
@@ -639,6 +672,28 @@
       "tier": "good",
       "title": "Infamous Iron Man (Bendis)",
       "total": 13
+    },
+    {
+      "cat": "comic",
+      "finished": "2026-12",
+      "hrs": 1.5,
+      "id": "comic-books-of-doom",
+      "note": "Brubaker, #1–6. Doom's origin. Owned.",
+      "progress": 6,
+      "status": "done",
+      "tier": "good",
+      "title": "Fantastic Four: Books of Doom",
+      "total": 6
+    },
+    {
+      "cat": "comic",
+      "finished": "2026-12",
+      "hrs": 0.75,
+      "id": "comic-triumph-and-torment",
+      "note": "Stern & Mignola graphic novel (1989).",
+      "status": "done",
+      "tier": "good",
+      "title": "Doctor Strange & Doctor Doom: Triumph and Torment"
     }
   ],
   "synced": true,
@@ -686,15 +741,6 @@
     ],
     "book": [
       {
-        "author": "Mary Shelley",
-        "cat": "book",
-        "id": "frankenstein-mary-shelley",
-        "mine": "Owned",
-        "note": "The original sci-fi novel: about creation, responsibility, and what makes something human.",
-        "status": "next",
-        "title": "Frankenstein"
-      },
-      {
         "author": "Harper Lee",
         "cat": "book",
         "id": "to-kill-a-mockingbird-harper-lee",
@@ -711,20 +757,18 @@
         "mine": "On Goodreads list, very short",
         "status": "next",
         "title": "The Communist Manifesto"
+      },
+      {
+        "at": "Home read",
+        "author": "E.B. White",
+        "cat": "book",
+        "id": "charlotte-s-web-e-b-white",
+        "mine": "Gift, read any day, basically one GO trip",
+        "status": "next",
+        "title": "Charlotte's Web"
       }
     ],
     "comic": [
-      {
-        "cat": "comic",
-        "hrs": 1.5,
-        "id": "comic-books-of-doom",
-        "note": "Brubaker, #1–6. Doom's origin. Owned.",
-        "progress": 0,
-        "status": "next",
-        "tier": "good",
-        "title": "Fantastic Four: Books of Doom",
-        "total": 6
-      },
       {
         "cat": "comic",
         "hrs": 1.25,
@@ -746,6 +790,15 @@
         "tier": "good",
         "title": "Fantastic Four #5 + Annual #2",
         "total": 2
+      },
+      {
+        "cat": "comic",
+        "hrs": 0.75,
+        "id": "comic-emperor-doom",
+        "note": "1987 graphic novel. Doom rules the world.",
+        "status": "next",
+        "tier": "good",
+        "title": "Avengers: Emperor Doom"
       }
     ],
     "game": [
@@ -810,15 +863,6 @@
     "show": [
       {
         "cat": "show",
-        "hrs": 2.5,
-        "id": "show-avengers-infinity-war",
-        "note": "Rewatch Thu Dec 17.",
-        "status": "next",
-        "tier": "must",
-        "title": "Avengers: Infinity War (film)"
-      },
-      {
-        "cat": "show",
         "hrs": 5,
         "id": "show-fleabag",
         "note": "Oct 2026. 12 eps. Perfect.",
@@ -828,12 +872,21 @@
       },
       {
         "cat": "show",
-        "hrs": 3,
-        "id": "show-avengers-endgame",
-        "note": "Rewatch Fri Dec 18.",
+        "hrs": 11,
+        "id": "show-band-of-brothers",
+        "note": "Nov 2026. Peak prestige TV.",
         "status": "next",
         "tier": "must",
-        "title": "Avengers: Endgame (film)"
+        "title": "Band of Brothers"
+      },
+      {
+        "cat": "show",
+        "hrs": 18,
+        "id": "show-slow-horses",
+        "note": "Nov 2026–2027. Gary Oldman MI5 thriller.",
+        "status": "next",
+        "tier": "must",
+        "title": "Slow Horses"
       }
     ]
   }
