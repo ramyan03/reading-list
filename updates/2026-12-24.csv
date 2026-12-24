@@ -1,0 +1,22 @@
+id,field,value
+frankenstein-mary-shelley,status,done
+frankenstein-mary-shelley,finished,2026-12
+children-of-dune-frank-herbert,finished,2026-11
+east-of-eden-john-steinbeck,status,active
+east-of-eden-john-steinbeck,started,2026-12
+east-of-eden-john-steinbeck,at,Page 45
+comic-avengers-vol-5-hickman,started,2026-12
+comic-new-avengers-vol-3-hickman,started,2026-12
+comic-triumph-and-torment,status,done
+comic-triumph-and-torment,finished,2026-12
+comic-books-of-doom,status,done
+comic-books-of-doom,finished,2026-12
+comic-books-of-doom,progress,6
+comic-absolute-batman,progress,6
+comic-absolute-batman,total,6
+show-avengers-infinity-war,status,done
+show-avengers-infinity-war,finished,2026-12
+show-captain-america-brave-new-world,status,done
+show-captain-america-brave-new-world,finished,2026-12
+show-avengers-endgame,status,done
+show-avengers-endgame,finished,2026-12
